@@ -1,0 +1,85 @@
+.navbar {
+  width: 100%;
+  background-color: var(--siena);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 40px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+}
+
+.nav-logo-img {
+  height: 70px;
+  width: auto;
+  object-fit: contain;
+  margin-top: -10px;
+  margin-bottom: -10px;
+}
+
+.nav-logo span {
+  color: white;
+  font-family: "Playfair Display", serif;
+  font-size: 1.7rem;
+  letter-spacing: 0.04em;
+  font-weight: 600;
+}
+
+/* LINKS */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 26px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1.05rem;
+  transition: 0.25s ease;
+}
+
+.nav-links a:hover {
+  color: var(--oro);
+}
+
+.nav-admin {
+  background-color: var(--oro);
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: 0.25s;
+  color: #fff !important;
+}
+
+.nav-admin:hover {
+  background-color: #b68a23;
+}
+
+@media (max-width: 720px) {
+  .navbar {
+    padding: 12px 18px;
+  }
+
+  .nav-logo span {
+    font-size: 1.3rem;
+  }
+
+  .nav-logo-img {
+    height: 40px;
+  }
+
+  .nav-links {
+    gap: 16px;
+  }
+}
